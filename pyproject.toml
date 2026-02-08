@@ -1,5 +1,5 @@
 [project]
-name = "ros2-mcp-server"
+name = "iflow-mcp_kakimochi-ros2-mcp-server"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -8,3 +8,6 @@ dependencies = [
     "fastmcp",
     "numpy",
 ]
+
+[project.scripts]
+ros2-mcp-server = "ros2_mcp_server:main"
